@@ -535,19 +535,17 @@ contact.css
                 text-decoration: none;
                 color: rgb(0, 0, 0);
             }
-           
-
 
 ```
 ## OUTPUT:
 Home:
-![alt text](image.png)
+lohitrest/lohitapp/static/image.png
 Menu:
-![alt text](image-1.png)
+lohitrest/lohitapp/static/image-1.png
 Admin:
-![alt text](image-2.png)
+lohitrest/lohitapp/static/image-2.png
 Contact:
-![alt text](image-3.png)
+lohitrest/lohitapp/static/image-3.png
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
