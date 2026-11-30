@@ -1,0 +1,48 @@
+            .header
+            {
+                display: flex;
+                border: 2px solid rgb(0, 0, 0);
+                padding: 10px;
+                background: rgba(0, 255, 106, 0.534);
+                position: fixed;
+                width: 100%;
+                top: 0%;
+                left: 0%;
+                justify-content: space-evenly;
+            }
+            .head-child1
+            {
+                background-color: rgb(223, 213, 8);
+            }
+            .font-child1
+            {
+                font-size: 100px;
+                color: rgb(3, 113, 248);
+            }
+            .font-child2
+            {
+                text-align: center;
+            }
+            body
+            {
+                background: linear-gradient(-45deg,rgb(170, 255, 0),yellow ,rgb(213, 75, 0) );
+            }
+            footer
+            {
+                position: fixed;
+                bottom: 0%;
+                background: grey;
+                width: 100%;
+                left: 0%;
+                text-align: center;
+            }
+            a
+            {
+                text-decoration: none;
+                color: rgb(0, 0, 0);
+            }
+            .img1
+            {
+                height:350px ;
+                width: 650px;
+            }
