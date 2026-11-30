@@ -539,13 +539,13 @@ contact.css
 ```
 ## OUTPUT:
 Home:
-lohitrest/lohitapp/static/image.png
+![alt text](image.png)
 Menu:
-lohitrest/lohitapp/static/image-1.png
+![alt text](image-1.png)
 Admin:
-lohitrest/lohitapp/static/image-2.png
+![alt text](image-2.png)
 Contact:
-lohitrest/lohitapp/static/image-3.png
+![alt text](image-3.png)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
